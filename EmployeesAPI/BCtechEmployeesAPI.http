@@ -1,0 +1,6 @@
+@BCtechEmployeesAPI_HostAddress = http://localhost:5047
+
+GET {{BCtechEmployeesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
